@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Stackly Atelier — handmade kits, in-studio workshops, and a maker community. Materials that make makers.">
+  <title>Stackly Atelier — Make. Create. Belong.</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/premium.css">
+  <link rel="stylesheet" href="css/premium-responsive.css">
+</head>
+<body class="page-home">
+
+  <div class="preloader" role="status" aria-live="polite">
+    <img src="images/stackly-clay.webp" alt="Stackly Atelier" class="preloader__mark" width="320" height="132">
+    <p class="preloader__tagline">Opening the studio…</p>
+    <div class="preloader__track"><div class="preloader__progress"></div></div>
+  </div>
+
+  <header class="site-header site-header--pro site-header--transparent">
+    <div class="container site-header__inner">
+      <a href="index.html" class="site-logo" aria-label="Stackly Atelier home">
+        <img src="images/stackly-clay.webp" alt="Stackly Atelier" class="site-logo__mark" width="320" height="132">
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="index.html" class="site-nav__link">Home</a>
+        <a href="about.html" class="site-nav__link">About</a>
+        <a href="services.html" class="site-nav__link">Services</a>
+        <a href="contact.html" class="site-nav__link">Contact</a>
+      </nav>
+      <div class="site-header__actions">
+        <a href="login.html" class="btn btn--outline btn--sm">Login</a>
+        <a href="register.html" class="btn btn--primary btn--sm">Sign up</a>
+        <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="nav-panel" id="navPanel">
+      <div class="nav-panel__links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-panel__actions">
+        <a href="login.html" class="btn btn--outline">Login</a>
+        <a href="register.html" class="btn btn--primary">Sign up</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero__media" aria-hidden="true">
+        <video
+          class="hero__video"
+          src="images/Hero-video.mp4"
+          autoplay
+          muted
+          loop
+          playsinline
+        ></video>
+        <div class="hero__overlay"></div>
+      </div>
+      <div class="container hero__inner">
+        <p class="kicker">Stackly Atelier</p>
+        <h1 class="hero__headline" data-hero-type>Materials that make <em>makers.</em></h1>
+        <p class="hero__lead">Handmade kits, kiln-side workshops, and studio supplies gathered for people who like to get clay under their nails.</p>
+        <div class="btn-group">
+          <a href="404.html" class="btn btn--primary btn--lg">Shop kits</a>
+          <a href="404.html" class="btn btn--outline btn--lg">Book a workshop</a>
+        </div>
+      </div>
+      <a href="#categories" class="hero__scroll" aria-label="Scroll to the studio floor">
+        <span></span>
+      </a>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span class="marquee__item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M7 10c0-3 2.2-5.5 5-5.5S17 7 17 10c0 6-2.2 11-5 11s-5-5-5-11z"/><path d="M8.5 11.5h7"/></svg>Stoneware grog</span>
+        <span class="marquee__item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M9 3h6v3H9z"/><path d="M8 6h8l-.8 4.2A5.2 5.2 0 0 1 10.1 15H9.9A5.2 5.2 0 0 1 4.8 10.2L4 6h4"/><path d="M10 15v6h4v-6"/></svg>Walnut ink</span>
+        <span class="marquee__item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M8 19c4-1 6-6 4.5-10.5C11 5 8 4 8 4s1 4-1 7c-1.6 2.4-1 6 1 8z"/><path d="M13 18c3.2-.6 5.2-4.8 3.8-8.6C15.4 6.2 13 5.2 13 5.2s.7 3.2-.8 5.6c-1.2 1.9-.6 5.2 1.2 7.2z"/></svg>Merino roving</span>
+        <span class="marquee__item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 5.5h10.5L18.5 8v11H6z"/><path d="M16.5 5.5V8h2"/><path d="M9 12h6M9 15.5h4.5"/></svg>Cotton rag paper</span>
+        <span class="marquee__item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="8.5" cy="12" r="3.2"/><circle cx="15.5" cy="12" r="2.2"/><path d="M11.5 12h1.6"/></svg>Brass findings</span>
+        <span class="marquee__item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3s5 6.2 5 10.2A5 5 0 1 1 7 13.2C7 9.2 12 3 12 3z"/></svg>Indigo vat</span>
+        <span class="marquee__item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 20V9l6-4 6 4v11"/><path d="M6 20h12"/><path d="M9.5 20v-5.5h5V20"/></svg>Kiln wash</span>
+        <span class="marquee__item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="8" cy="12" r="3.2"/><path d="M11 12h9"/><path d="M17.5 12v4.5"/><path d="M20 12v3.2"/></svg>Beeswax thread</span>
+        <span class="marquee__item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M7 10c0-3 2.2-5.5 5-5.5S17 7 17 10c0 6-2.2 11-5 11s-5-5-5-11z"/><path d="M8.5 11.5h7"/></svg>Stoneware grog</span>
+        <span class="marquee__item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M9 3h6v3H9z"/><path d="M8 6h8l-.8 4.2A5.2 5.2 0 0 1 10.1 15H9.9A5.2 5.2 0 0 1 4.8 10.2L4 6h4"/><path d="M10 15v6h4v-6"/></svg>Walnut ink</span>
+        <span class="marquee__item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M8 19c4-1 6-6 4.5-10.5C11 5 8 4 8 4s1 4-1 7c-1.6 2.4-1 6 1 8z"/><path d="M13 18c3.2-.6 5.2-4.8 3.8-8.6C15.4 6.2 13 5.2 13 5.2s.7 3.2-.8 5.6c-1.2 1.9-.6 5.2 1.2 7.2z"/></svg>Merino roving</span>
+        <span class="marquee__item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 5.5h10.5L18.5 8v11H6z"/><path d="M16.5 5.5V8h2"/><path d="M9 12h6M9 15.5h4.5"/></svg>Cotton rag paper</span>
+        <span class="marquee__item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="8.5" cy="12" r="3.2"/><circle cx="15.5" cy="12" r="2.2"/><path d="M11.5 12h1.6"/></svg>Brass findings</span>
+        <span class="marquee__item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3s5 6.2 5 10.2A5 5 0 1 1 7 13.2C7 9.2 12 3 12 3z"/></svg>Indigo vat</span>
+        <span class="marquee__item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 20V9l6-4 6 4v11"/><path d="M6 20h12"/><path d="M9.5 20v-5.5h5V20"/></svg>Kiln wash</span>
+        <span class="marquee__item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="8" cy="12" r="3.2"/><path d="M11 12h9"/><path d="M17.5 12v4.5"/><path d="M20 12v3.2"/></svg>Beeswax thread</span>
+      </div>
+    </div>
+
+    <section class="cat-band" id="categories" data-workshop-carousel>
+      <div class="container">
+        <div class="cat-head">
+          <div>
+            <p class="kicker">The studio floor</p>
+            <h2 class="section-title">Find your bench</h2>
+          </div>
+          <div class="cat-nav">
+            <button type="button" data-cat-prev aria-label="Previous categories">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+            </button>
+            <button type="button" data-cat-next aria-label="Next categories">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="cat-carousel__viewport">
+          <div class="cat-track">
+          <a href="404.html" class="cat-tile">
+            <img src="images/cat-pottery.webp" alt="Pottery wheel and clay vessels">
+            <div class="cat-tile__body">
+              <span>Wheel &amp; handbuild</span>
+              <h3>Pottery &amp; Clay</h3>
+            </div>
+          </a>
+          <a href="404.html" class="cat-tile">
+            <img src="images/cat-painting.webp" alt="Brushes and watercolor pans">
+            <div class="cat-tile__body">
+              <span>Pigment &amp; paper</span>
+              <h3>Painting &amp; Inks</h3>
+            </div>
+          </a>
+          <a href="404.html" class="cat-tile">
+            <img src="images/cat-yarn.webp" alt="Yarn skeins">
+            <div class="cat-tile__body">
+              <span>Spin, dye, stitch</span>
+              <h3>Yarn &amp; Fiber</h3>
+            </div>
+          </a>
+          <a href="404.html" class="cat-tile">
+            <img src="images/cat-paper.webp" alt="Paper press and sketch sheets">
+            <div class="cat-tile__body">
+              <span>Press &amp; bind</span>
+              <h3>Paper &amp; Print</h3>
+            </div>
+          </a>
+          <a href="404.html" class="cat-tile">
+            <img src="images/cat-jewelry.webp" alt="Beads and brass on a bench">
+            <div class="cat-tile__body">
+              <span>Metals &amp; beads</span>
+              <h3>Jewelry Studio</h3>
+            </div>
+          </a>
+          <a href="404.html" class="cat-tile">
+            <img src="images/cat-kids.webp" alt="Kids craft box">
+            <div class="cat-tile__body">
+              <span>Weekend tables</span>
+              <h3>Kids Craft Boxes</h3>
+            </div>
+          </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--mist" id="kits">
+      <div class="container">
+        <div class="section-header" data-aos>
+          <p class="kicker">Best-selling kits</p>
+          <h2 class="section-title">Boxes that already know the next step</h2>
+          <p class="section-lead">Each kit is packed on Clay Lane — tools, materials, and a folded studio note so you can start the same evening.</p>
+        </div>
+        <div class="kit-grid">
+          <article class="kit-card" data-aos>
+            <div class="kit-card__media">
+              <img src="images/kit-clay.webp" alt="Dawn Clay Box with a small vessel">
+              <span class="kit-card__badge">Clay</span>
+            </div>
+            <div class="kit-card__body">
+              <h3>Dawn Clay Box</h3>
+              <p>Stoneware, rib, sponge, and a glaze sample for two cups.</p>
+              <div class="kit-card__meta">
+                <span class="price-num">₹1,890</span>
+                <span class="stars" aria-label="4.8 out of 5">★★★★★</span>
+              </div>
+              <a href="404.html" class="btn btn--outline btn--sm">Quick view</a>
+            </div>
+          </article>
+          <article class="kit-card" data-aos data-aos-delay="80">
+            <div class="kit-card__media">
+              <img src="images/kit-ink.webp" alt="Ink and Wash Studio kit">
+              <span class="kit-card__badge">Ink</span>
+            </div>
+            <div class="kit-card__body">
+              <h3>Ink &amp; Wash Studio</h3>
+              <p>Walnut ink, two brushes, cotton rag pad, and a still-life prompt.</p>
+              <div class="kit-card__meta">
+                <span class="price-num">₹1,450</span>
+                <span class="stars" aria-label="4.9 out of 5">★★★★★</span>
+              </div>
+              <a href="404.html" class="btn btn--outline btn--sm">Quick view</a>
+            </div>
+          </article>
+          <article class="kit-card" data-aos data-aos-delay="160">
+            <div class="kit-card__media">
+              <img src="images/kit-fiber.webp" alt="Fiber Circle Kit yarn">
+              <span class="kit-card__badge">Fiber</span>
+            </div>
+            <div class="kit-card__body">
+              <h3>Fiber Circle Kit</h3>
+              <p>Merino, hoop, and a macramé map for a wall piece you can finish in a weekend.</p>
+              <div class="kit-card__meta">
+                <span class="price-num">₹2,190</span>
+                <span class="stars" aria-label="4.7 out of 5">★★★★☆</span>
+              </div>
+              <a href="404.html" class="btn btn--outline btn--sm">Quick view</a>
+            </div>
+          </article>
+          <article class="kit-card" data-aos>
+            <div class="kit-card__media">
+              <img src="images/kit-paper.webp" alt="Pressed Paper Lab kit">
+              <span class="kit-card__badge">Paper</span>
+            </div>
+            <div class="kit-card__body">
+              <h3>Pressed Paper Lab</h3>
+              <p>Deckled sheets, bone folder, and a linocut starter for cards.</p>
+              <div class="kit-card__meta">
+                <span class="price-num">₹1,290</span>
+                <span class="stars" aria-label="4.6 out of 5">★★★★☆</span>
+              </div>
+              <a href="404.html" class="btn btn--outline btn--sm">Quick view</a>
+            </div>
+          </article>
+          <article class="kit-card" data-aos data-aos-delay="80">
+            <div class="kit-card__media">
+              <img src="images/kit-jewelry.webp" alt="Brass and Bead Bench kit">
+              <span class="kit-card__badge">Jewelry</span>
+            </div>
+            <div class="kit-card__body">
+              <h3>Brass &amp; Bead Bench</h3>
+              <p>Findings, pliers, and a pair of earring blanks ready to stamp.</p>
+              <div class="kit-card__meta">
+                <span class="price-num">₹2,450</span>
+                <span class="stars" aria-label="4.8 out of 5">★★★★★</span>
+              </div>
+              <a href="404.html" class="btn btn--outline btn--sm">Quick view</a>
+            </div>
+          </article>
+          <article class="kit-card" data-aos data-aos-delay="160">
+            <div class="kit-card__media">
+              <img src="images/kit-kids.webp" alt="Little Hands craft box">
+              <span class="kit-card__badge">Kids</span>
+            </div>
+            <div class="kit-card__body">
+              <h3>Little Hands Box</h3>
+              <p>Non-toxic clay, stamps, and a family project that survives the kitchen table.</p>
+              <div class="kit-card__meta">
+                <span class="price-num">₹990</span>
+                <span class="stars" aria-label="5 out of 5">★★★★★</span>
+              </div>
+              <a href="404.html" class="btn btn--outline btn--sm">Quick view</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--mist" id="how">
+      <div class="container">
+        <div class="section-header section-header--center" data-aos>
+          <p class="kicker">How Atelier works</p>
+          <h2 class="section-title">Four quiet steps from curiosity to a finished piece</h2>
+          <p class="section-lead">Same materials at home or on Clay Lane. The desk stays with you after the box is open.</p>
+        </div>
+        <ol class="flow">
+          <li class="flow-step">
+            <div class="flow-step__rail">
+              <span class="flow-step__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2.5"/><path d="M12 4v2.2M12 17.8V20M4 12h2.2M17.8 12H20"/></svg>
+              </span>
+            </div>
+            <span class="flow-step__index">Step 01</span>
+            <h3>Choose a craft</h3>
+            <p>Clay, ink, fiber, paper, or jewelry — pick the bench that already feels like yours.</p>
+          </li>
+          <li class="flow-step">
+            <div class="flow-step__rail">
+              <span class="flow-step__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3.5 8.5 12 4.5l8.5 4-8.5 4-8.5-4z"/><path d="M3.5 8.5v7.2L12 20l8.5-4.3V8.5"/><path d="M12 12.5V20"/></svg>
+              </span>
+            </div>
+            <span class="flow-step__index">Step 02</span>
+            <h3>Pick a kit or class</h3>
+            <p>Ship a box home, or book a seat under the kiln window. Same materials either way.</p>
+          </li>
+          <li class="flow-step">
+            <div class="flow-step__rail">
+              <span class="flow-step__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 20l3.2-.9 11-11a2.2 2.2 0 1 0-3.1-3.1l-11 11L4 20z"/><path d="M13.2 6.8l3.9 3.9"/></svg>
+              </span>
+            </div>
+            <span class="flow-step__index">Step 03</span>
+            <h3>Create at home or in studio</h3>
+            <p>Follow the studio note, ask a maker on WhatsApp, or work beside us on Clay Lane.</p>
+          </li>
+          <li class="flow-step">
+            <div class="flow-step__rail">
+              <span class="flow-step__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4.2 12A7.8 7.8 0 0 1 17.4 6.4L20 8.5"/><path d="M20 4.2V8.5h-4.3"/><path d="M19.8 12A7.8 7.8 0 0 1 6.6 17.6L4 15.5"/><path d="M4 19.8V15.5h4.3"/></svg>
+              </span>
+            </div>
+            <span class="flow-step__index">Step 04</span>
+            <h3>Share &amp; reorder</h3>
+            <p>Bring the piece back for firing, post it to the makers wall, and restock what ran out.</p>
+          </li>
+        </ol>
+        <p class="flow-note">Ready for a bench? <a href="404.html">Shop kits</a> or <a href="404.html">book a workshop</a>.</p>
+      </div>
+    </section>
+
+    <section class="section section--mist" id="studio-film">
+      <div class="container">
+        <div class="film" data-film-player>
+          <div class="film__media">
+            <video class="film__video" playsinline preload="metadata">
+              <source src="images/Live-studio-video.mp4" type="video/mp4">
+            </video>
+            <div class="film__veil"></div>
+          </div>
+          <div class="film__content">
+            <button type="button" class="film-play" data-film-play aria-label="Watch the studio film">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            </button>
+            <div class="film__copy">
+              <p class="kicker">Live studio</p>
+              <h2 class="section-title">Watch the studio film</h2>
+              <p class="section-lead">Kiln glow, wheel hum, and the Saturday rush — a quiet look at how Stackly Atelier actually works.</p>
+              <p class="film__meta">2 minutes · Clay Lane</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="why">
+      <div class="container">
+        <div class="section-header section-header--center" data-aos>
+          <p class="kicker">Why makers stay</p>
+          <h2 class="section-title">A shop that behaves like a studio</h2>
+          <p class="section-lead">Named clay, twelve seats, and a desk that still packs the Friday boxes.</p>
+        </div>
+        <div class="why-bento">
+          <article class="why-lead" data-aos>
+            <div class="why-lead__media" aria-hidden="true">
+              <img src="images/about-story.webp" alt="" width="900" height="720">
+            </div>
+            <div class="why-lead__body">
+              <p class="kicker">Open studio promise</p>
+              <h3>We source like makers, pack like neighbors, and teach like we still remember the first crooked bowl.</h3>
+              <p>No mystery brands. Clay bodies are named. Ink is walnut or indigo, not “earth tone #4.” If a kit is late, you hear from the same desk that packed it.</p>
+            </div>
+          </article>
+          <div class="why-list" data-aos data-aos-delay="80">
+            <article class="why-item">
+              <span class="why-item__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3c2.8 3.2 7 8.2 7 12.2A7 7 0 1 1 5 15.2C5 11.2 9.2 6.2 12 3z"/></svg>
+              </span>
+              <div>
+                <strong>Materials with a provenance</strong>
+                <p>Stoneware from Mandya, rag paper from Pune, merino we can trace to the mill tag.</p>
+              </div>
+            </article>
+            <article class="why-item">
+              <span class="why-item__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="9" cy="8" r="2.2"/><circle cx="16" cy="8.5" r="2"/><path d="M4.5 19c.6-3 2.6-4.6 4.6-4.6s4 1.6 4.5 4.6"/><path d="M13.2 19c.4-2.2 1.8-3.4 3.3-3.4 1.6 0 3 1.2 3.5 3.4"/></svg>
+              </span>
+              <div>
+                <strong>Classes that leave room</strong>
+                <p>Twelve seats, not thirty. Time to throw, rest, and ask the unglamorous questions.</p>
+              </div>
+            </article>
+            <article class="why-item">
+              <span class="why-item__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 18h16"/><path d="M6 18V9.5l6-3.5 6 3.5V18"/><path d="M10 18v-5h4v5"/></svg>
+              </span>
+              <div>
+                <strong>A bench after you leave</strong>
+                <p>Members get kiln slots, restock lists, and first look at Saturday drops.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--mist" id="stories">
+      <div class="container">
+        <div class="section-header section-header--center" data-aos>
+          <p class="kicker">Testimonials</p>
+          <h2 class="section-title">What makers say after the first firing</h2>
+          <p class="section-lead">Rated 4.9 by people who still have clay under their nails — kits, classes, and a desk that answers.</p>
+        </div>
+        <div class="story-carousel" data-story-carousel>
+          <div class="story-carousel__viewport">
+            <div class="story-carousel__track">
+              <article class="story-card">
+                <div class="story-card__stars" aria-label="5 out of 5">
+                  <span></span><span></span><span></span><span></span><span></span>
+                </div>
+                <blockquote>“The Dawn Clay Box felt like the studio posted it next door. I was on the wheel that weekend — and the glaze chip actually matched Mira’s buckets.”</blockquote>
+                <div class="story-card__top">
+                  <img src="images/avatar-mira.webp" alt="">
+                  <div>
+                    <strong>Mira Sen</strong>
+                    <span>Potter · Bengaluru</span>
+                  </div>
+                </div>
+              </article>
+              <article class="story-card">
+                <div class="story-card__stars" aria-label="5 out of 5">
+                  <span></span><span></span><span></span><span></span><span></span>
+                </div>
+                <blockquote>“Walnut ink, two brushes, rag paper. No 48-colour set I’ll never open. One prompt, and I finally painted a page I kept.”</blockquote>
+                <div class="story-card__top">
+                  <img src="images/avatar-arun.webp" alt="">
+                  <div>
+                    <strong>Arun Iyer</strong>
+                    <span>Weekend watercolor</span>
+                  </div>
+                </div>
+              </article>
+              <article class="story-card">
+                <div class="story-card__stars" aria-label="5 out of 5">
+                  <span></span><span></span><span></span><span></span><span></span>
+                </div>
+                <blockquote>“Kids Studio is the only class I’d give five stars. His pinch pot came home fired and named — not crumbling in a zip bag.”</blockquote>
+                <div class="story-card__top">
+                  <img src="images/avatar-leila.webp" alt="">
+                  <div>
+                    <strong>Leila D’Souza</strong>
+                    <span>Family table</span>
+                  </div>
+                </div>
+              </article>
+              <article class="story-card">
+                <div class="story-card__stars story-card__stars--four" aria-label="4 out of 5">
+                  <span></span><span></span><span></span><span></span><span></span>
+                </div>
+                <blockquote>“Studio Pro is the kiln calendar I wanted. Named clay, two slots, and a human on the line when a batch pinholes.”</blockquote>
+                <div class="story-card__top">
+                  <img src="images/avatar-kabir.webp" alt="">
+                  <div>
+                    <strong>Kabir Rao</strong>
+                    <span>Studio pro</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+          <div class="story-carousel__nav">
+            <button type="button" class="story-nav-btn" data-story-prev aria-label="Previous testimonials">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+            </button>
+            <button type="button" class="story-nav-btn" data-story-next aria-label="Next testimonials">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="workshops">
+      <div class="container">
+        <div class="section-header section-header--center" data-aos>
+          <p class="kicker">Upcoming on Clay Lane</p>
+          <h2 class="section-title">Workshops with seats left</h2>
+          <p class="section-lead">Small tables. Named instructors. Tea at 4.</p>
+        </div>
+        <div class="workshop-grid">
+          <article class="workshop-card" data-aos>
+            <div class="workshop-card__date" aria-label="22 August">
+              <span class="workshop-card__day">22</span>
+              <span class="workshop-card__month">Aug</span>
+            </div>
+            <div class="workshop-card__body">
+              <span class="workshop-card__tag">Clay</span>
+              <h3>Wheel throwing — first bowls</h3>
+              <p>Three hours on the wheel with Mira. Bisque included if you leave the piece.</p>
+              <div class="workshop-card__foot">
+                <span class="seat">4 seats left</span>
+                <a href="404.html">Hold a seat</a>
+              </div>
+            </div>
+          </article>
+          <article class="workshop-card" data-aos data-aos-delay="60">
+            <div class="workshop-card__date" aria-label="29 August">
+              <span class="workshop-card__day">29</span>
+              <span class="workshop-card__month">Aug</span>
+            </div>
+            <div class="workshop-card__body">
+              <span class="workshop-card__tag">Dye</span>
+              <h3>Indigo vat afternoon</h3>
+              <p>Dye a scarf and a scrap bundle. Wear clothes you can stain.</p>
+              <div class="workshop-card__foot">
+                <span class="seat">6 seats left</span>
+                <a href="404.html">Hold a seat</a>
+              </div>
+            </div>
+          </article>
+          <article class="workshop-card" data-aos>
+            <div class="workshop-card__date" aria-label="5 September">
+              <span class="workshop-card__day">05</span>
+              <span class="workshop-card__month">Sep</span>
+            </div>
+            <div class="workshop-card__body">
+              <span class="workshop-card__tag">Ink</span>
+              <h3>Watercolor still life</h3>
+              <p>Fruit, linen, and walnut line. Bring nothing but curiosity.</p>
+              <div class="workshop-card__foot">
+                <span class="seat">9 seats left</span>
+                <a href="404.html">Hold a seat</a>
+              </div>
+            </div>
+          </article>
+          <article class="workshop-card" data-aos data-aos-delay="60">
+            <div class="workshop-card__date" aria-label="12 September">
+              <span class="workshop-card__day">12</span>
+              <span class="workshop-card__month">Sep</span>
+            </div>
+            <div class="workshop-card__body">
+              <span class="workshop-card__tag">Kids</span>
+              <h3>Kids clay Saturday</h3>
+              <p>Ages 6–12 with a grown-up. Pinch pots that actually get fired.</p>
+              <div class="workshop-card__foot">
+                <span class="seat">7 seats left</span>
+                <a href="404.html">Hold a seat</a>
+              </div>
+            </div>
+          </article>
+        </div>
+        <p class="workshop-note"><a href="404.html" class="btn btn--primary">See all workshops</a></p>
+      </div>
+    </section>
+
+    <section class="section section--mist" id="pricing">
+      <div class="container">
+        <div class="section-header section-header--center" data-aos>
+          <p class="kicker">Studio plans</p>
+          <h2 class="section-title">Three ways to keep a bench</h2>
+          <p class="section-lead">Start with a kit, share a family table, or keep kiln slots on the calendar. Pause any month.</p>
+        </div>
+        <div class="price-grid">
+          <article class="price-card" data-aos>
+            <p class="price-card__name">Hobbyist</p>
+            <p class="price-card__for">One craft, at your own pace</p>
+            <p class="price-card__amount"><span class="price-num">₹990</span><span>from a kit</span></p>
+            <ul class="price-card__list">
+              <li>Kit restocks when you run out</li>
+              <li>Open workshop calendar</li>
+              <li>WhatsApp studio desk</li>
+              <li>Studio note in every box</li>
+            </ul>
+            <a href="404.html" class="btn btn--outline">Shop kits</a>
+          </article>
+          <article class="price-card price-card--featured" data-aos data-aos-delay="80">
+            <span class="price-card__badge">Most chosen</span>
+            <p class="price-card__name">Maker</p>
+            <p class="price-card__for">Monthly drop and Saturday seats</p>
+            <p class="price-card__amount"><span class="price-num">₹1,650</span><span>/ month</span></p>
+            <ul class="price-card__list">
+              <li>Rotating clay, ink, fiber, or paper</li>
+              <li>Saturday seats 24 hours early</li>
+              <li>Kiln slots if you work in studio</li>
+              <li>Pause any month — no points</li>
+            </ul>
+            <a href="404.html" class="btn btn--primary">Makers club</a>
+          </article>
+          <article class="price-card" data-aos data-aos-delay="160">
+            <p class="price-card__name">Studio Pro</p>
+            <p class="price-card__for">Named clay and a kiln calendar</p>
+            <p class="price-card__amount"><span class="price-num">₹2,900</span><span>/ month</span></p>
+            <ul class="price-card__list">
+              <li>Monthly drop plus two kiln slots</li>
+              <li>Named clay bodies, not mystery mixes</li>
+              <li>Direct kiln calendar access</li>
+              <li>First look at Saturday drops</li>
+            </ul>
+            <a href="404.html" class="btn btn--outline">See membership</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="journal">
+      <div class="container">
+        <div class="section-header section-header--center" data-aos>
+          <p class="kicker">From the studio desk</p>
+          <h2 class="section-title">Notes we actually use at the bench</h2>
+          <p class="section-lead">Short reads from Clay Lane — firing, ink, and the kits we pack on Fridays.</p>
+        </div>
+        <div class="blog-grid">
+          <article class="blog-card" data-aos>
+            <a href="404.html" class="blog-card__media">
+              <img src="images/kit-clay.webp" alt="Stoneware cups on a drying board">
+            </a>
+            <div class="blog-card__body">
+              <div class="blog-card__meta"><span>Clay</span><time datetime="2026-08-12">12 Aug 2026</time></div>
+              <h3><a href="404.html">How to keep kit clay from drying before you throw</a></h3>
+              <p>Wrap, rest, and a little water — the same note we tuck into every Dawn Clay Box.</p>
+              <a href="404.html" class="blog-card__more">Read note</a>
+            </div>
+          </article>
+          <article class="blog-card" data-aos data-aos-delay="80">
+            <a href="404.html" class="blog-card__media">
+              <img src="images/kit-ink.webp" alt="Walnut ink and a cotton rag pad">
+            </a>
+            <div class="blog-card__body">
+              <div class="blog-card__meta"><span>Ink</span><time datetime="2026-08-05">05 Aug 2026</time></div>
+              <h3><a href="404.html">Walnut ink vs bottled sepia — what we pack and why</a></h3>
+              <p>One bottle, two brushes, rag paper. The still-life prompt is optional. The walnut is not.</p>
+              <a href="404.html" class="blog-card__more">Read note</a>
+            </div>
+          </article>
+          <article class="blog-card" data-aos data-aos-delay="160">
+            <a href="404.html" class="blog-card__media">
+              <img src="images/life-learn.webp" alt="Makers at a studio table">
+            </a>
+            <div class="blog-card__body">
+              <div class="blog-card__meta"><span>Kiln</span><time datetime="2026-07-28">28 Jul 2026</time></div>
+              <h3><a href="404.html">A first firing without panic: what we do on Mondays</a></h3>
+              <p>Bisque, glaze, and the waiting. Bring the piece back — we will not let it sit in a plastic bag.</p>
+              <a href="404.html" class="blog-card__more">Read note</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--mist" id="faq">
+      <div class="container faq-wrap">
+        <div class="section-header section-header--center" data-aos>
+          <p class="kicker">Studio desk</p>
+          <h2 class="section-title">Questions we answer every week</h2>
+          <p class="section-lead">Shipping, seats, unused clay, and the makers club — without the fine print fog.</p>
+        </div>
+        <div class="faq-list">
+          <article class="faq-item is-open">
+            <button type="button" class="faq-item__q" aria-expanded="true">How do kits ship, and how fast?
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+            </button>
+            <div class="faq-item__a">Boxes leave Indiranagar Tuesday and Friday. Bengaluru usually next day; most of India in 3–5. Clay is wrapped so it does not dry in transit. You get a packing note with the courier slip.</div>
+          </article>
+          <article class="faq-item">
+            <button type="button" class="faq-item__q" aria-expanded="false">How do I book a workshop?
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+            </button>
+            <div class="faq-item__a">Choose a date on Services, or write to us with your craft. Seats are held for 12 hours after you start checkout. Members see Saturday openings a day early.</div>
+          </article>
+          <article class="faq-item">
+            <button type="button" class="faq-item__q" aria-expanded="false">Can I return unused materials?
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+            </button>
+            <div class="faq-item__a">Unopened clay, fiber, and paper can come back within 14 days. Mixed glaze, cut yarn, and used kits stay with you — we will help you finish them instead.</div>
+          </article>
+          <article class="faq-item">
+            <button type="button" class="faq-item__q" aria-expanded="false">What is makers club membership?
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+            </button>
+            <div class="faq-item__a">A monthly materials drop, priority class booking, and kiln-slot access if you work in studio. Pause any month. No points theater — just a bench that stays yours.</div>
+          </article>
+        </div>
+        <p class="faq-note">Still stuck? <a href="404.html">Write the desk</a> or tap WhatsApp.</p>
+      </div>
+    </section>
+
+    <section class="cta-band" id="club">
+      <div class="container cta-band__inner">
+        <p class="kicker">Makers club</p>
+        <h2 class="section-title">Get weekly studio drops &amp; class alerts</h2>
+        <p class="section-lead">One note on Fridays: what came off the kiln, which kits restocked, and which seats are left.</p>
+        <form class="cta-band__form" data-validate data-form="newsletter" data-success-msg="You are on the studio list.">
+          <label class="visually-hidden" for="newsEmail" style="position:absolute;clip:rect(0,0,0,0)">Email</label>
+          <input id="newsEmail" type="email" name="email" required placeholder="you@studio.mail" autocomplete="email">
+          <a href="404.html" class="btn btn--primary" data-reset-form>Makers club</a>
+        </form>
+        <p class="form-msg"></p>
+        <ul class="cta-band__perks">
+          <li>Friday kiln note</li>
+          <li>Seat alerts</li>
+          <li>Pause any month</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="site-logo" aria-label="Stackly Atelier home">
+            <img src="images/stackly-clay.webp" alt="Stackly Atelier" class="site-logo__mark" width="320" height="132">
+          </a>
+          <p>Make. Create. Belong. A store built like a studio — kits, classes, and a community around Clay Lane.</p>
+          <div class="social-links">
+            <a href="404.html" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+            <a href="404.html" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="18" cy="6" r="1.5" fill="currentColor" stroke="none"/></svg></a>
+            <a href="404.html" aria-label="Pinterest"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.3 2 11.6c0 4 2.5 7.4 6.1 8.6-.1-.7-.2-1.8 0-2.6.2-.7 1.3-5.4 1.3-5.4s-.3-.7-.3-1.6c0-1.5.9-2.6 2-2.6.9 0 1.4.7 1.4 1.5 0 .9-.6 2.3-.9 3.5-.3 1.1.5 1.9 1.6 1.9 1.9 0 3.2-2.4 3.2-5.2 0-2.1-1.4-3.7-4-3.7-2.9 0-4.7 2.1-4.7 4.5 0 .8.2 1.4.6 1.9.1.2.2.2.1.5l-.2.8c0 .3-.4.4-.6.3-1.6-.7-2.3-2.4-2.3-4.4 0-3.3 2.8-7.2 8.3-7.2 4.4 0 7.3 3.2 7.3 6.6 0 4.5-2.5 7.9-6.2 7.9-1.2 0-2.4-.7-2.8-1.4l-.8 3c-.3 1-1 2.2-1.5 2.9 1.3.4 2.6.6 4 .6 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg></a>
+            <a href="404.html" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.75 15.5v-7l6.5 3.5-6.5 3.5z"/></svg></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="404.html">Craft kits</a></li>
+            <li><a href="404.html">Studio plans</a></li>
+            <li><a href="404.html">Studio journal</a></li>
+            <li><a href="404.html">Membership</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Workshops</h4>
+          <ul>
+            <li><a href="404.html">In-studio classes</a></li>
+            <li><a href="404.html">Kids Studio</a></li>
+            <li><a href="404.html">Corporate days</a></li>
+            <li><a href="404.html">The Atelier method</a></li>
+          </ul>
+        </div>
+        <div class="footer-col footer-support">
+          <h4>Support</h4>
+          <p class="footer-support__item">
+            <span class="footer-support__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></span>
+            <a href="404.html">hello@stacklyatelier.com</a>
+          </p>
+          <p class="footer-support__item">
+            <span class="footer-support__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+            WhatsApp: <a href="404.html">+91 98450 22118</a>
+          </p>
+          <p class="footer-support__item">
+            <span class="footer-support__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+            14 Clay Lane, Indiranagar, Bengaluru
+          </p>
+        </div>
+      </div>
+      <div class="footer-bar">
+        <span>© <span data-year></span> Stackly Atelier. All rights reserved.</span>
+        <div class="footer-legal">
+          <a href="404.html">Privacy</a>
+          <a href="404.html">Terms</a>
+          <a href="404.html">Studio care</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

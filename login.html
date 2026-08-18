@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sign in to your Stackly Atelier maker account or studio admin desk.">
+  <title>Login — Stackly Atelier</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/premium.css">
+  <link rel="stylesheet" href="css/premium-responsive.css">
+</head>
+<body class="page-login">
+
+  <div class="preloader" role="status" aria-live="polite">
+    <img src="images/stackly-clay.webp" alt="Stackly Atelier" class="preloader__mark" width="320" height="132">
+    <p class="preloader__tagline">Opening the studio…</p>
+    <div class="preloader__track"><div class="preloader__progress"></div></div>
+  </div>
+
+  <main class="auth-page">
+    <div class="container">
+      <div class="auth-card">
+        <a href="index.html" class="auth-card__logo" aria-label="Stackly Atelier home">
+          <img src="images/stackly-clay.webp" alt="Stackly Atelier" width="320" height="132">
+        </a>
+        <h1>Welcome back to the bench</h1>
+        <p class="auth-card__sub">Sign in as a maker or as studio admin (demo).</p>
+
+        <form data-validate data-form="login">
+          <div class="role-selector" role="radiogroup" aria-label="Account role">
+            <label class="role-option is-selected">
+              <input type="radio" name="role" value="customer" checked>
+              Customer
+            </label>
+            <label class="role-option">
+              <input type="radio" name="role" value="admin">
+              Admin
+            </label>
+          </div>
+
+          <div class="form-group">
+            <label for="loginName">Full name</label>
+            <input type="text" id="loginName" name="name" required autocomplete="name" placeholder="Your name">
+          </div>
+          <div class="form-group">
+            <label for="loginId">Email</label>
+            <input type="email" id="loginId" name="email" required autocomplete="username" placeholder="you@studio.mail">
+          </div>
+          <div class="form-group">
+            <label for="loginPass">Password</label>
+            <input type="password" id="loginPass" name="password" data-validate="password" required autocomplete="current-password" placeholder="Min 6 characters">
+          </div>
+
+          <div class="auth-row">
+            <label class="check"><input type="checkbox" name="remember"> Remember me</label>
+            <a href="404.html">Forgot password?</a>
+          </div>
+
+          <div class="auth-actions">
+            <button type="submit" class="btn btn--primary">Sign in</button>
+            <button type="button" class="btn btn--outline" data-go-back>Go back</button>
+          </div>
+          <p class="form-msg"></p>
+        </form>
+
+        <p class="auth-footer-links">New to the studio? <a href="register.html">Create an account</a></p>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

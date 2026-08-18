@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Create a Stackly Atelier maker or admin demo account.">
+  <title>Sign up — Stackly Atelier</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/premium.css">
+  <link rel="stylesheet" href="css/premium-responsive.css">
+</head>
+<body class="page-register">
+
+  <div class="preloader" role="status" aria-live="polite">
+    <img src="images/stackly-clay.webp" alt="Stackly Atelier" class="preloader__mark" width="320" height="132">
+    <p class="preloader__tagline">Opening the studio…</p>
+    <div class="preloader__track"><div class="preloader__progress"></div></div>
+  </div>
+
+  <main class="auth-page">
+    <div class="container">
+      <div class="auth-card">
+        <a href="index.html" class="auth-card__logo" aria-label="Stackly Atelier home">
+          <img src="images/stackly-clay.webp" alt="Stackly Atelier" width="320" height="132">
+        </a>
+        <h1>Take a studio pass</h1>
+        <p class="auth-card__sub">Demo registration — no real account is created.</p>
+
+        <form data-validate data-form="register">
+          <div class="role-selector" role="radiogroup" aria-label="Account role">
+            <label class="role-option is-selected">
+              <input type="radio" name="role" value="customer" checked>
+              Customer
+            </label>
+            <label class="role-option">
+              <input type="radio" name="role" value="admin">
+              Admin
+            </label>
+          </div>
+
+          <div class="form-group">
+            <label for="regName">Full name</label>
+            <input type="text" id="regName" name="name" required autocomplete="name" placeholder="Your name">
+          </div>
+          <div class="form-group">
+            <label for="regEmail">Email</label>
+            <input type="email" id="regEmail" name="email" required autocomplete="email" placeholder="you@studio.mail">
+          </div>
+          <div class="form-group">
+            <label for="regPass">Password</label>
+            <input type="password" id="regPass" name="password" data-validate="password" required autocomplete="new-password" placeholder="Min 6 characters">
+          </div>
+          <div class="form-group">
+            <label for="regPass2">Confirm password</label>
+            <input type="password" id="regPass2" name="password2" data-validate="password" data-match="#regPass" required autocomplete="new-password" placeholder="Re-enter password">
+          </div>
+
+          <div class="auth-actions">
+            <button type="submit" class="btn btn--primary">Create account</button>
+            <button type="button" class="btn btn--outline" data-go-back>Go back</button>
+          </div>
+          <p class="form-msg"></p>
+        </form>
+
+        <p class="auth-footer-links">Already have a pass? <a href="login.html">Sign in</a></p>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

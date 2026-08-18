@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Stackly Atelier admin desk — products, workshops, orders, inventory, and reports.">
+  <title>Studio admin — Stackly Atelier</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/premium.css">
+  <link rel="stylesheet" href="css/premium-responsive.css">
+</head>
+<body class="dash-body" data-role="admin">
+
+  <div class="dash-backdrop" aria-hidden="true"></div>
+
+  <div class="dash-layout">
+    <aside class="dash-sidebar">
+      <a href="index.html" class="dash-sidebar__brand">
+        <img src="images/stackly-clay.webp" alt="Stackly Atelier" width="320" height="132">
+      </a>
+      <p class="dash-sidebar__label">Studio admin</p>
+      <nav class="dash-nav" aria-label="Admin">
+        <a href="#" class="dash-nav__link is-active" data-panel="panel-dash" data-title="Overview">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+          Overview
+        </a>
+        <a href="#" class="dash-nav__link" data-panel="panel-products" data-title="Products">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+          Products
+        </a>
+        <a href="#" class="dash-nav__link" data-panel="panel-workshops" data-title="Workshops">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+          Workshops
+        </a>
+        <a href="#" class="dash-nav__link" data-panel="panel-orders" data-title="Orders">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2h12l3 7H3z"/><path d="M3 9v11a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V9"/></svg>
+          Orders
+        </a>
+        <a href="#" class="dash-nav__link" data-panel="panel-customers" data-title="Customers">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
+          Customers
+        </a>
+        <a href="#" class="dash-nav__link" data-panel="panel-inventory" data-title="Inventory">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 8V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v2"/><rect x="3" y="8" width="18" height="12" rx="2"/></svg>
+          Inventory
+        </a>
+        <a href="#" class="dash-nav__link" data-panel="panel-reports" data-title="Reports">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 20V10M12 20V4M6 20v-6"/></svg>
+          Reports
+        </a>
+        <a href="#" class="dash-nav__link" data-panel="panel-settings" data-title="Settings">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+          Settings
+        </a>
+        <a href="#" class="dash-nav__link dash-nav__link--danger" data-logout>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+          Logout
+        </a>
+      </nav>
+      <div class="dash-sidebar__footer">Ops · Clay Lane kiln</div>
+    </aside>
+
+    <div class="dash-main">
+      <header class="dash-topbar">
+        <div class="dash-topbar__left">
+          <button type="button" class="dash-menu-btn" aria-label="Open menu">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          </button>
+          <h1>Overview</h1>
+        </div>
+        <div class="dash-topbar__right">
+          <button type="button" class="dash-note" aria-label="Notifications">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg>
+          </button>
+          <span class="dash-badge">Live demo</span>
+          <div class="dash-user">
+            <div class="dash-user__avatar" data-user-initial>A</div>
+            <div class="dash-user__meta">
+              <strong data-user-name>Studio Admin</strong>
+              <small>Clay Lane desk</small>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <div class="dash-content">
+        <section class="dash-panel is-active" id="panel-dash">
+          <div class="kpi-grid">
+            <div class="kpi-card glass">
+              <div class="kpi-card__label">Revenue today</div>
+              <div class="kpi-card__value price-num">₹48,620</div>
+              <div class="kpi-card__hint">12 kits · 3 class seats</div>
+            </div>
+            <div class="kpi-card glass">
+              <div class="kpi-card__label">Open orders</div>
+              <div class="kpi-card__value price-num">27</div>
+              <div class="kpi-card__hint">9 packing · 18 courier</div>
+            </div>
+            <div class="kpi-card glass">
+              <div class="kpi-card__label">Workshop seats</div>
+              <div class="kpi-card__value price-num">26</div>
+              <div class="kpi-card__hint">left this week of 48</div>
+            </div>
+            <div class="kpi-card glass">
+              <div class="kpi-card__label">Low-stock alerts</div>
+              <div class="kpi-card__value price-num">4</div>
+              <div class="kpi-card__hint">Merino, walnut ink, grog, brass</div>
+            </div>
+          </div>
+          <div class="dash-grid">
+            <div class="panel-block glass">
+              <h3>Kit sales this week</h3>
+              <div class="chart-row" aria-hidden="true">
+                <div class="chart-col" data-height="45"></div>
+                <div class="chart-col" data-height="70"></div>
+                <div class="chart-col" data-height="38"></div>
+                <div class="chart-col" data-height="88"></div>
+                <div class="chart-col" data-height="62"></div>
+                <div class="chart-col" data-height="74"></div>
+                <div class="chart-col" data-height="51"></div>
+              </div>
+            </div>
+            <div class="panel-block glass">
+              <h3>Upcoming sessions</h3>
+              <table class="dash-table">
+                <tbody>
+                  <tr><td>22 Aug</td><td>Wheel throwing</td><td>8 / 12</td></tr>
+                  <tr><td>29 Aug</td><td>Indigo vat</td><td>6 / 12</td></tr>
+                  <tr><td>05 Sep</td><td>Watercolor</td><td>3 / 12</td></tr>
+                  <tr><td>12 Sep</td><td>Kids clay</td><td>5 / 12</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div class="panel-block glass">
+            <h3>Recent orders</h3>
+            <div class="dash-table-wrap">
+              <table class="dash-table">
+                <thead><tr><th>Order</th><th>Maker</th><th>Item</th><th>Status</th><th>Amount</th></tr></thead>
+                <tbody>
+                  <tr><td>SA-2044</td><td>Mira S.</td><td>Dawn Clay Box</td><td><span class="status status--info">Transit</span></td><td>₹1,890</td></tr>
+                  <tr><td>SA-2043</td><td>Kabir R.</td><td>Studio Pro</td><td><span class="status status--ok">Paid</span></td><td>₹2,900</td></tr>
+                  <tr><td>SA-2041</td><td>Leila D.</td><td>Kids Saturday</td><td><span class="status status--ok">Booked</span></td><td>₹1,200</td></tr>
+                  <tr><td>SA-2039</td><td>Arun I.</td><td>Paper Lab</td><td><span class="status status--warn">Packing</span></td><td>₹1,290</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <section class="dash-panel" id="panel-products">
+          <div class="panel-block glass">
+            <h3>Products</h3>
+            <table class="dash-table">
+              <thead><tr><th>Kit</th><th>Price</th><th>Stock</th></tr></thead>
+              <tbody>
+                <tr><td>Dawn Clay Box</td><td>₹1,890</td><td>42</td></tr>
+                <tr><td>Ink &amp; Wash Studio</td><td>₹1,450</td><td>18</td></tr>
+                <tr><td>Fiber Circle Kit</td><td>₹2,190</td><td>7</td></tr>
+                <tr><td>Brass &amp; Bead Bench</td><td>₹2,450</td><td>11</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="dash-panel" id="panel-workshops">
+          <div class="panel-block glass">
+            <h3>Workshop calendar</h3>
+            <p>Wheel 22 Aug · Indigo 29 Aug · Watercolor 5 Sep · Kids 12 Sep. Instructors assigned. Demo only.</p>
+          </div>
+        </section>
+
+        <section class="dash-panel" id="panel-orders">
+          <div class="panel-block glass">
+            <h3>Orders queue</h3>
+            <p>27 open. Friday packing list printed at 16:00. Courier pickup 17:30.</p>
+          </div>
+        </section>
+
+        <section class="dash-panel" id="panel-customers">
+          <div class="panel-block glass">
+            <h3>Customers</h3>
+            <p>1,842 makers · 214 members · 36 Studio Pro. Demo snapshot.</p>
+          </div>
+        </section>
+
+        <section class="dash-panel" id="panel-inventory">
+          <div class="panel-block glass">
+            <h3>Low-stock alerts</h3>
+            <ul class="service-bullets">
+              <li>Merino roving — 4 skeins</li>
+              <li>Walnut ink — 6 bottles</li>
+              <li>Stoneware grog — 2 bags</li>
+              <li>Brass findings — 1 card</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="dash-panel" id="panel-reports">
+          <div class="panel-block glass">
+            <h3>Engagement</h3>
+            <p>Class occupancy 72% · kit repeat rate 38% · newsletter Friday open 51% (demo).</p>
+            <div class="chart-row" aria-hidden="true">
+              <div class="chart-col" data-height="55"></div>
+              <div class="chart-col" data-height="72"></div>
+              <div class="chart-col" data-height="48"></div>
+              <div class="chart-col" data-height="90"></div>
+              <div class="chart-col" data-height="66"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="dash-panel" id="panel-settings">
+          <div class="panel-block glass">
+            <h3>Settings</h3>
+            <p>Studio hours, kiln calendar, and WhatsApp desk number. Demo — changes are not saved.</p>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>
